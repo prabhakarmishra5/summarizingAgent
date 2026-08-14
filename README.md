@@ -1,6 +1,3 @@
-I reviewed the repository and its current structure. The first version is already moving toward a clean, modular agent architecture: a dedicated research agent, separate prompts, a web-search tool, prompt-loading utilities, environment configuration, and a simple main.py entry point. The agent uses LangChain’s create_agent, ChatOpenAI with gpt-4o-mini, and a custom search_and_fetch_webpage tool backed by Serper. (GitHub)
-
-Here is a LinkedIn-ready post around 500 words:
 Building My First Research & Summarization Agent – Version 1
 I’m excited to share the latest commit of my Research & Summarization Agent, the first version of a project I’m building to explore how AI agents can move beyond simple question-answering and actually perform web-based research.
 
