@@ -1,48 +1,22 @@
-from dotenv import load_dotenv
-from langchain.agents import create_agent
-from langchain_openai import ChatOpenAI
-
-from tools.web_search import search_and_fetch_webpage
-
-#print("TOOL:", search_and_fetch_webpage)
-
-load_dotenv()
+from agents.web_research_agent import create_web_research_agent
 
 
-llm = ChatOpenAI(
-    model="gpt-4o-mini",
-    temperature=0,
-)
+def main():
+    agent = create_web_research_agent()
+
+    response = agent.invoke(
+        {
+            "messages": [
+                {
+                    "role": "user",
+                    "content": "What are the main features of LangChain?",
+                }
+            ]
+        }
+    )
+
+    print(response["messages"][-1].content)
 
 
-agent = create_agent(
-    model=llm,
-    tools=[search_and_fetch_webpage],
-    system_prompt="""
-You are a research assistant.
-
-You have access to a web search tool called
-search_and_fetch_webpage.
-
-Use this tool whenever you need information from
-the internet.
-
-Do not claim that you searched the internet unless
-you actually used the tool.
-""",
-)
-
-
-response = agent.invoke(
-    {
-        "messages": [
-            {
-                "role": "user",
-                "content": "What are the main features of MongoDB Atlas?",
-            }
-        ]
-    }
-)
-
-
-print(response["messages"][-1].content)
+if __name__ == "__main__":
+    main()
