@@ -6,3 +6,4 @@ beautifulsoup4
 langchain
 pymongo 
 python-dotenv
+psycopg2
