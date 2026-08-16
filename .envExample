@@ -4,7 +4,13 @@ OPENAI_API_KEY=
 # Serper
 SERPER_API_KEY=
 
+########################################################################
+######################### MongoDB - For NoSQL #########################
+########################################################################
+
+
 # MongoDB Atlas
+MONGODB_Enable=TRUE
 MONGODB_USERNAME=
 MONGODB_PASSWORD=
 MONGODB_HOST=
@@ -20,8 +26,12 @@ MONGODB_VECTOR_INDEX=
 # Embedding
 OPENAI_EMBEDDING_MODEL=
 
+########################################################################
+########################### MongoDB - NoSQL ###########################
+########################################################################
+
 #  PostgreSQL
-POSTGRESQL_Enabled=TRUE
+POSTGRESQL_Enable=TRUE
 POSTGRESQL_USERNAME=
 postgresql_password=
 POSTGRESQL_HOST=

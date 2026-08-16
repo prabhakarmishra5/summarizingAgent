@@ -1,6 +1,8 @@
 import os
-import psycopg2
+from urllib.parse import quote_plus
+
 from dotenv import load_dotenv
+import psycopg2
 
 load_dotenv()
 
